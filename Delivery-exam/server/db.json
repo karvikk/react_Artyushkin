@@ -1,0 +1,189 @@
+{
+  "products": [
+    {
+      "id": 1,
+      "name": "Комплексный обед «Классика»",
+      "description": "Суп дня, второе блюдо с гарниром, свежий салат и компот. Идеально для офисного обеда.",
+      "price": 450,
+      "category": "Комплексные",
+      "brand": "OfficeMeal",
+      "image": "https://images.unsplash.com/photo-1546069901-ba9599a7e63c?w=600&h=400&fit=crop&q=80",
+      "isSet": true,
+      "calories": 650,
+      "available": true
+    },
+    {
+      "id": 2,
+      "name": "Обед «Фитнес»",
+      "description": "Куриная грудка на пару, киноа, свежие овощи и греческий йогурт. Низкокалорийный набор.",
+      "price": 520,
+      "category": "Диетические",
+      "brand": "FitKitchen",
+      "image": "https://images.unsplash.com/photo-1512621776951-a57141f2eefd?w=600&h=400&fit=crop&q=80",
+      "isSet": true,
+      "calories": 480,
+      "available": true
+    },
+    {
+      "id": 3,
+      "name": "Вегетарианский набор",
+      "description": "Овощной суп-пюре, паста с томатами и базиликом, зелёный салат и сезонные фрукты.",
+      "price": 480,
+      "category": "Вегетарианские",
+      "brand": "GreenBite",
+      "image": "https://images.unsplash.com/photo-1540420773420-3366772f4999?w=600&h=400&fit=crop&q=80",
+      "isSet": true,
+      "calories": 520,
+      "available": true
+    },
+    {
+      "id": 4,
+      "name": "Бизнес-ланч «Премиум»",
+      "description": "Крем-суп из белых грибов, стейк из говядины с овощами-гриль, десерт и свежевыжатый сок.",
+      "price": 690,
+      "category": "Комплексные",
+      "brand": "OfficeMeal",
+      "image": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?w=600&h=400&fit=crop&q=80",
+      "isSet": true,
+      "calories": 780,
+      "available": true
+    },
+    {
+      "id": 5,
+      "name": "Суп-пюре из тыквы",
+      "description": "Нежный крем-суп с тыквой, сливками и тыквенными семечками. Подаётся с крутонами.",
+      "price": 220,
+      "category": "Супы",
+      "brand": "HomeKitchen",
+      "image": "https://images.unsplash.com/photo-1476718406336-bb5a9690ee2a?w=600&h=400&fit=crop&q=80",
+      "isSet": false,
+      "calories": 280,
+      "available": true
+    },
+    {
+      "id": 6,
+      "name": "Курица терияки с рисом",
+      "description": "Нежная курица в соусе терияки, рис басмати и обжаренные овощи.",
+      "price": 390,
+      "category": "Вторые блюда",
+      "brand": "FitKitchen",
+      "image": "https://images.unsplash.com/photo-1604908176997-125f25cc6f3d?w=600&h=400&fit=crop&q=80",
+      "isSet": false,
+      "calories": 540,
+      "available": true
+    },
+    {
+      "id": 7,
+      "name": "Салат Цезарь с курицей",
+      "description": "Классический салат с курицей гриль, пармезаном, крутонами и фирменным соусом.",
+      "price": 310,
+      "category": "Салаты",
+      "brand": "OfficeMeal",
+      "image": "https://images.unsplash.com/photo-1546793665-c74683f339c1?w=600&h=400&fit=crop&q=80",
+      "isSet": false,
+      "calories": 420,
+      "available": true
+    },
+    {
+      "id": 8,
+      "name": "Обед «Лёгкий день»",
+      "description": "Овощной бульон, запечённая белая рыба с овощами, свежий салат и зелёный чай.",
+      "price": 490,
+      "category": "Диетические",
+      "brand": "FitKitchen",
+      "image": "https://images.unsplash.com/photo-1467003909585-2f8a72700288?w=600&h=400&fit=crop&q=80",
+      "isSet": true,
+      "calories": 410,
+      "available": true
+    },
+    {
+      "id": 9,
+      "name": "Борщ украинский",
+      "description": "Наваристый борщ со сметаной и чесночными пампушками. Классика русской кухни.",
+      "price": 250,
+      "category": "Супы",
+      "brand": "HomeKitchen",
+      "image": "https://images.unsplash.com/photo-1604908178453-48b87e0e0e0a?w=600&h=400&fit=crop&q=80",
+      "isSet": false,
+      "calories": 320,
+      "available": true
+    },
+    {
+      "id": 10,
+      "name": "Паста карбонара",
+      "description": "Спагетти с беконом, пармезаном и сливочным соусом. Горячее блюдо дня.",
+      "price": 380,
+      "category": "Вторые блюда",
+      "brand": "GreenBite",
+      "image": "https://images.unsplash.com/photo-1621996346565-e3dbc646d9a7?w=600&h=400&fit=crop&q=80",
+      "isSet": false,
+      "calories": 620,
+      "available": true
+    }
+  ],
+  "orders": [
+    {
+      "id": 1,
+      "customerName": "Иван Петров",
+      "company": "ООО ТехноСофт",
+      "office": "Офис 305, ул. Ленина 12",
+      "phone": "+7 (999) 123-45-67",
+      "email": "ivan@technosoft.ru",
+      "items": [
+        {
+          "productId": 1,
+          "name": "Комплексный обед «Классика»",
+          "price": 450,
+          "quantity": 5,
+          "deliveryDays": ["Пн", "Вт", "Ср", "Чт", "Пт"]
+        }
+      ],
+      "total": 2250,
+      "status": "new",
+      "createdAt": "2025-12-01T10:30:00.000Z",
+      "comment": "Доставка к 12:00"
+    },
+    {
+      "id": 2,
+      "customerName": "Анна Сидорова",
+      "company": "АО МаркетПлюс",
+      "office": "Бизнес-центр Север, 7 этаж",
+      "phone": "+7 (912) 987-65-43",
+      "email": "anna@marketplus.ru",
+      "items": [
+        {
+          "productId": 2,
+          "name": "Обед «Фитнес»",
+          "price": 520,
+          "quantity": 3,
+          "deliveryDays": ["Пн", "Ср", "Пт"]
+        },
+        {
+          "productId": 7,
+          "name": "Салат Цезарь с курицей",
+          "price": 310,
+          "quantity": 3,
+          "deliveryDays": ["Пн", "Ср", "Пт"]
+        }
+      ],
+      "total": 2490,
+      "status": "processing",
+      "createdAt": "2025-12-02T14:15:00.000Z",
+      "comment": ""
+    }
+  ],
+  "categories": [
+    { "id": 1, "name": "Комплексные", "description": "Полноценные обеды из нескольких блюд" },
+    { "id": 2, "name": "Диетические", "description": "Низкокалорийные и полезные наборы" },
+    { "id": 3, "name": "Вегетарианские", "description": "Без мяса и рыбы" },
+    { "id": 4, "name": "Супы", "description": "Первые блюда" },
+    { "id": 5, "name": "Вторые блюда", "description": "Горячие основные блюда" },
+    { "id": 6, "name": "Салаты", "description": "Свежие салаты" }
+  ],
+  "brands": [
+    { "id": 1, "name": "OfficeMeal", "description": "Классические офисные обеды" },
+    { "id": 2, "name": "FitKitchen", "description": "Здоровое питание" },
+    { "id": 3, "name": "GreenBite", "description": "Вегетарианская кухня" },
+    { "id": 4, "name": "HomeKitchen", "description": "Домашняя еда" }
+  ]
+}
