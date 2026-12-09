@@ -1,5 +1,5 @@
 import { useState } from 'react'
-import { useNavigate } from 'react-router-dom'
+import { useNavigate, Link } from 'react-router-dom'
 
 const ADMIN_USER = 'admin'
 const ADMIN_PASS = 'admin123'
@@ -62,6 +62,12 @@ export default function AdminLogin() {
         <p className="text-xs text-gray-400 text-center mt-4">
           Логин: admin · Пароль: admin123
         </p>
+
+        <div className="mt-6 text-center">
+          <Link to="/catalog" className="text-sm text-primary-600 hover:underline">
+            ← Вернуться в каталог
+          </Link>
+        </div>
       </div>
     </div>
   )

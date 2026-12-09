@@ -103,7 +103,7 @@
       "price": 250,
       "category": "Супы",
       "brand": "HomeKitchen",
-      "image": "https://images.unsplash.com/photo-1604908178453-48b87e0e0e0a?w=600&h=400&fit=crop&q=80",
+      "image": "https://images.unsplash.com/photo-1547592166-23ac45744acd?w=600&h=400&fit=crop&q=80",
       "isSet": false,
       "calories": 320,
       "available": true
@@ -115,7 +115,7 @@
       "price": 380,
       "category": "Вторые блюда",
       "brand": "GreenBite",
-      "image": "https://images.unsplash.com/photo-1621996346565-e3dbc646d9a7?w=600&h=400&fit=crop&q=80",
+      "image": "https://images.unsplash.com/photo-1551183053-bf91a1d81141?w=600&h=400&fit=crop&q=80",
       "isSet": false,
       "calories": 620,
       "available": true
@@ -135,7 +135,13 @@
           "name": "Комплексный обед «Классика»",
           "price": 450,
           "quantity": 5,
-          "deliveryDays": ["Пн", "Вт", "Ср", "Чт", "Пт"]
+          "deliveryDays": [
+            "Пн",
+            "Вт",
+            "Ср",
+            "Чт",
+            "Пт"
+          ]
         }
       ],
       "total": 2250,
@@ -156,14 +162,22 @@
           "name": "Обед «Фитнес»",
           "price": 520,
           "quantity": 3,
-          "deliveryDays": ["Пн", "Ср", "Пт"]
+          "deliveryDays": [
+            "Пн",
+            "Ср",
+            "Пт"
+          ]
         },
         {
           "productId": 7,
           "name": "Салат Цезарь с курицей",
           "price": 310,
           "quantity": 3,
-          "deliveryDays": ["Пн", "Ср", "Пт"]
+          "deliveryDays": [
+            "Пн",
+            "Ср",
+            "Пт"
+          ]
         }
       ],
       "total": 2490,
@@ -173,17 +187,57 @@
     }
   ],
   "categories": [
-    { "id": 1, "name": "Комплексные", "description": "Полноценные обеды из нескольких блюд" },
-    { "id": 2, "name": "Диетические", "description": "Низкокалорийные и полезные наборы" },
-    { "id": 3, "name": "Вегетарианские", "description": "Без мяса и рыбы" },
-    { "id": 4, "name": "Супы", "description": "Первые блюда" },
-    { "id": 5, "name": "Вторые блюда", "description": "Горячие основные блюда" },
-    { "id": 6, "name": "Салаты", "description": "Свежие салаты" }
+    {
+      "id": 1,
+      "name": "Комплексные",
+      "description": "Полноценные обеды из нескольких блюд"
+    },
+    {
+      "id": 2,
+      "name": "Диетические",
+      "description": "Низкокалорийные и полезные наборы"
+    },
+    {
+      "id": 3,
+      "name": "Вегетарианские",
+      "description": "Без мяса и рыбы"
+    },
+    {
+      "id": 4,
+      "name": "Супы",
+      "description": "Первые блюда"
+    },
+    {
+      "id": 5,
+      "name": "Вторые блюда",
+      "description": "Горячие основные блюда"
+    },
+    {
+      "id": 6,
+      "name": "Салаты",
+      "description": "Свежие салаты"
+    }
   ],
   "brands": [
-    { "id": 1, "name": "OfficeMeal", "description": "Классические офисные обеды" },
-    { "id": 2, "name": "FitKitchen", "description": "Здоровое питание" },
-    { "id": 3, "name": "GreenBite", "description": "Вегетарианская кухня" },
-    { "id": 4, "name": "HomeKitchen", "description": "Домашняя еда" }
+    {
+      "id": 1,
+      "name": "OfficeMeal",
+      "description": "Классические офисные обеды"
+    },
+    {
+      "id": 2,
+      "name": "FitKitchen",
+      "description": "Здоровое питание"
+    },
+    {
+      "id": 3,
+      "name": "GreenBite",
+      "description": "Вегетарианская кухня"
+    },
+    {
+      "id": 4,
+      "name": "HomeKitchen",
+      "description": "Домашняя еда"
+    }
   ]
 }
